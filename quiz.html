@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QUIZPOP - Test Your Brain!</title>
+    <link rel="stylesheet" href="quiz.css" />
+  </head>
+  <body>
+    <div class="quiz-container">
+      <p class="quiz-instruction">
+        Pick your answer and see if you're right! 💜
+      </p>
+      <header>
+        <h1>QUIZ<span>POP!</span></h1>
+        <p>Let's test those brain cells 🧠</p>
+      </header>
+      <div class="score-badge">🏆 QUIZ CHALLENGE</div>
+      <input type="radio" name="page" id="q1" checked />
+      <input type="radio" name="page" id="q2" />
+      <input type="radio" name="page" id="q3" />
+
+      <div class="quiz-card question-one">
+        <div class="quiz-info">
+          <span>QUESTION 01 / 03</span>
+          <span>20 POINTS</span>
+        </div>
+        <div class="progress"><div class="progress-fill"></div></div>
+        <h2>Which planet is known as the Red Planet?</h2>
+
+        <div class="answers">
+          <label class="answer"
+            ><input type="radio" name="a1" /><span>A. Venus</span></label
+          >
+          <label class="answer correct">
+            <input type="radio" name="a1" />
+            <span>B. Mars <small>✓ Correct!</small></span>
+          </label>
+          <label class="answer"
+            ><input type="radio" name="a1" /><span>C. Jupiter</span></label
+          >
+          <label class="answer"
+            ><input type="radio" name="a1" /><span>D. Saturn</span></label
+          >
+        </div>
+        <label for="q2" class="next-btn">NEXT QUESTION →</label>
+      </div>
+
+      <div class="quiz-card question-two">
+        <div class="quiz-info">
+          <span>QUESTION 02 / 03</span>
+          <span>20 POINTS</span>
+        </div>
+        <div class="progress"><div class="progress-fill"></div></div>
+        <h2>Which animal is the largest on Earth?</h2>
+
+        <div class="answers">
+          <label class="answer"
+            ><input type="radio" name="a2" /><span>A. Elephant</span></label
+          >
+          <label class="answer"
+            ><input type="radio" name="a2" /><span>B. Giraffe</span></label
+          >
+          <label class="answer correct">
+            <input type="radio" name="a2" />
+            <span>C. Blue Whale <small>✓ Correct!</small></span>
+          </label>
+          <label class="answer"
+            ><input type="radio" name="a2" /><span>D. Shark</span></label
+          >
+        </div>
+        <label for="q3" class="next-btn">NEXT QUESTION →</label>
+      </div>
+
+      <div class="quiz-card question-three">
+        <div class="quiz-info">
+          <span>QUESTION 03 / 03</span>
+          <span>20 POINTS</span>
+        </div>
+        <div class="progress"><div class="progress-fill"></div></div>
+        <h2>What does HTML stand for?</h2>
+
+        <div class="answers">
+          <label class="answer"
+            ><input type="radio" name="a3" /><span
+              >A. Hyper Trainer Marking Language</span
+            ></label
+          >
+          <label class="answer correct">
+            <input type="radio" name="a3" />
+            <span>A. Hyper Text Markup Language <small>✓ Correct!</small></span>
+          </label>
+          <label class="answer"
+            ><input type="radio" name="a3" /><span
+              >C. High Text Machine Language</span
+            ></label
+          >
+          <label class="answer"
+            ><input type="radio" name="a3" /><span
+              >D. Home Tool Markup Language</span
+            ></label
+          >
+        </div>
+        <div class="completion-message">🎉 You made it to the end!</div>
+
+        <label class="next-btn" for="q1">Play Again ↻</label>
+      </div>
+
+      <footer>Made with ❤️ by Blynx Dev Studio</footer>
+    </div>
+  </body>
+</html>
